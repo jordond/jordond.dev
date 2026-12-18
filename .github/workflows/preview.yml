@@ -120,14 +120,14 @@ jobs:
           PR_NUMBER: ${{ github.event.pull_request.number }}
 
       - name: Comment preview URL
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
         with:
           header: preview
           path: comment.md
 
       - name: Comment preview failure
         if: failure()
-        uses: marocchino/sticky-pull-request-comment@v3
+        uses: marocchino/sticky-pull-request-comment@c3e6139e1aa911ef0265c0fbefdcf036f68acdfe # v4.0.2
         with:
           header: preview
           message: |
