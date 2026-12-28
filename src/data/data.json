@@ -1,6 +1,20 @@
 {
   "apps": [
     {
+      "name": "PocketVCR",
+      "description": "Turn the videos on your phone into VHS tapes. Shelve them, play them in a deck with the noise, tracking, and sounds of a real VCR, then export with the look burned in. Runs on Android, iOS, and the web, and your videos never leave the device.\n\nBuilt with Kotlin Multiplatform and Compose Multiplatform.",
+      "homepage": "https://pocketvcr.com",
+      "og_image": "https://pocketvcr.com/og.png",
+      "open_source": true,
+      "role": "Founder",
+      "links": {
+        "github": "https://github.com/jordond/PocketVCR",
+        "play_store": "https://play.google.com/store/apps/details?id=com.pocketvcr",
+        "app_store": "https://apps.apple.com/app/id6838862859"
+      },
+      "topics": ["compose-multiplatform", "video", "retro", "mobile"]
+    },
+    {
       "name": "brewd",
       "description": "A cozy journal for the coffee you drink. Log a cup in seconds, then look back on every drink, cafe, and place you loved.",
       "homepage": "https://getbrewd.app",
